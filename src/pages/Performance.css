@@ -1,0 +1,51 @@
+/* -------- HERO (same style idea as pricing) -------- */
+.performance-hero {
+    background-image: url("/src/assets/performance-hero.jpg"); /* put your banner image here */
+    background-size: cover;
+    background-position: center;
+  }
+  
+  .performance-hero-overlay {
+    background: linear-gradient(90deg, rgba(0, 0, 0, 0.65), rgba(0, 0, 0, 0.35));
+  }
+  
+  .performance-hero-title {
+    color: #fff;
+    font-size: clamp(2.2rem, 4vw, 3rem);
+    font-weight: 800;
+  }
+  
+  .performance-hero-breadcrumb {
+    color: #e5eef7;
+    margin-top: 0.5rem;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+  }
+  
+  .performance-hero-breadcrumb span {
+    margin: 0 4px;
+  }
+  
+  .performance-hero-breadcrumb .active {
+    color: #ff5b00;
+  }
+  
+  /* -------- TABS SECTION -------- */
+  .performance-tabs-section {
+    background-color: #ffffff;
+  }
+  
+  .perf-tab-btn {
+    background: #201135;          /* dark purple like screenshot */
+    border: none;
+    padding: 0.85rem 1.2rem;
+    border-radius: 4px;
+    font-weight: 600;
+    font-size: 0.95rem;
+  }
+  
+  .perf-tab-btn:hover,
+  .perf-tab-btn:focus {
+    background: #341b56;
+  }
+  

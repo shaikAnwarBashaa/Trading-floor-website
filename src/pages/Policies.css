@@ -1,0 +1,69 @@
+
+  /* src/pages/Policies.css */
+
+  
+  .policies-hero {
+    background-image: url("/src/assets/hero-bg.jpg"); /* optional hero bg */
+    background-size: cover;
+    background-position: center;
+  } 
+
+
+  .policies-hero-overlay {
+    background: linear-gradient(90deg, rgba(0,0,0,0.55), rgba(0,0,0,0.25));
+    padding: 30px 0;
+  }
+  
+  .policies-hero-title {
+    color: #fff;
+    font-size: clamp(2.2rem, 5vw, 4rem);
+    font-weight: 800;
+    margin: 0;
+  }
+  
+  .policies-hero-breadcrumb {
+    color: rgba(229, 238, 247, 0.9);
+    margin-top: 8px;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+  }
+  
+  .policies-hero-breadcrumb .active {
+    color: #ff5b00;
+  }
+  
+  .policies-content h2 {
+    font-size: 2.2rem;
+    font-weight: 700;
+    color: #0f3257;
+    margin-bottom: 1rem;
+  }
+  
+  .policies-content p {
+    color: #394b5a;
+    line-height: 1.6;
+  }
+  
+  .policies-content ul {
+    margin-left: 1rem;
+    color: #394b5a;
+    line-height: 1.6;
+  }
+  
+  .policies-illustration {
+    max-width: 420px;
+    opacity: 0.98;
+  }
+  
+  /* headings inside content */
+  .policies-content h3 {
+    color: #0f3257;
+    margin-top: 1.25rem;
+    font-weight: 700;
+  }
+  
+  /* general spacing */
+  .policies-content li {
+    margin-bottom: 0.5rem;
+  }
+  
