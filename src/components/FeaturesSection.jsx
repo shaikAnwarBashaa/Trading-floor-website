@@ -2,18 +2,23 @@
 import React from "react";
 import { Container, Row, Col, Card } from "react-bootstrap";
 
+import featurepriceactionImage from '/src/assets/feature-price-action.png'
+import riskmangementImage from '/src/assets/feature-risk-management.png'
+
 const features = [
   {
     title: "Price Action Trading",
     desc:
       "Learn to read candlestick patterns, support & resistance, and chart movements without relying on complicated indicators.",
-    img: "/src/assets/feature-price-action.png",
+    // img: "/src/assets/feature-price-action.png",
+     img :{featurepriceactionImage}
   },
   {
     title: "Risk Management",
     desc:
       "Protect your capital, manage position sizing, and build strategies that ensure long-term growth.",
-    img: "/src/assets/feature-risk-management.png",
+    // img: "/src/assets/feature-risk-management.png",
+    img:{riskmangementImage}
   },
   {
     title: "Trading psychology",
