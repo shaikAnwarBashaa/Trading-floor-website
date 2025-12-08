@@ -19,7 +19,10 @@ export default function Policies() {
           <Row className="justify-content-center mb-4">
             <Col md={10} lg={8} className="text-center">
               <img
-                src="/src/assets/policies-illustration.png"
+                // src="/src/assets/policies-illustration.png"
+
+                src="/public/assets/policies-illustration.png"
+                
                 alt="Policies illustration"
                 className="img-fluid policies-illustration"
               />
