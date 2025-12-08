@@ -1,6 +1,7 @@
 // src/components/ContactSection.jsx
 import React, { useState } from "react";
 import { Container, Row, Col, Form, Button } from "react-bootstrap";
+import contactillustrationImage  from  '/src/assets/contact-illustration.png'
 
 export default function ContactSection() {
   const [form, setForm] = useState({ name: "", phone: "", email: "", message: "" });
@@ -45,9 +46,12 @@ export default function ContactSection() {
           {/* Left illustration */}
           <Col lg={5} md={12} className="text-center" data-aos="fade-right">
             <img
-              // src="/src/assets/contact-illustration.png"
+            src={contactillustrationImage}
+              //  src="/src/assets/contact-illustration.png"
               alt="Contact illustration"
-              className="img-fluid contact-illustration"  src="/public/assets/contact-illustration.png"
+               className="img-fluid contact-illustration" 
+                // src="/public/assets/contact-illustration.png"
+
             />
           </Col>
 
