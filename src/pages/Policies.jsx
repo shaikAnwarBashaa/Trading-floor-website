@@ -2,7 +2,7 @@
 import React from "react";
 import { Container, Row, Col } from "react-bootstrap";
 import "./Policies.css"; // same folder - create Policies.css
-
+import policiesImage from  "/public/assets/policies-illustration.png"
 export default function Policies() {
   return (
     <main className="policies-page">
@@ -21,8 +21,8 @@ export default function Policies() {
               <img
                 // src="/src/assets/policies-illustration.png"
 
-                src="/public/assets/policies-illustration.png"
-                
+                src={policiesImage}
+
                 alt="Policies illustration"
                 className="img-fluid policies-illustration"
               />
