@@ -2,7 +2,7 @@
 import React from "react";
 import { Container, Row, Col } from "react-bootstrap";
 import { Link } from "react-router-dom";
-
+import aboutImge from '/assets/about-illustration.png'
 
 export default function About() {
   return (
@@ -40,7 +40,8 @@ export default function About() {
 
             <Col lg={6} className="text-center">
               <img
-                src="/src/assets/about-illustration.png"
+                // src="/src/assets/about-illustration.png"
+                src={aboutImge}
                 alt="about illustration"
                 className="img-fluid"
                 style={{ maxWidth: 420 }}
