@@ -3,7 +3,9 @@ import React from "react";
 import { Container, Row, Col } from "react-bootstrap";
 import { Link } from "react-router-dom";
 import aboutImge from '/assets/about-illustration.png'
-
+import visionImage from "/src/assets/vision-icon.png"
+import missionImage  from '/src/assets/mission-icon.png'
+import valueImage from '/src/assets/values-icon.png'
 export default function About() {
   return (
     <main>
@@ -62,7 +64,8 @@ export default function About() {
       <Col lg={4} md={6}>
         <div className="vmv-card shadow-lg p-4 text-center">
           <img 
-            src="/src/assets/vision-icon.png" 
+            // src="/src/assets/vision-icon.png" 
+            src={visionImage}
             alt="Vision" 
             className="vmv-icon mb-3"
             width="80"
@@ -83,7 +86,8 @@ export default function About() {
       <Col lg={4} md={6}>
         <div className="vmv-card shadow-lg p-4 text-center">
           <img 
-            src="/src/assets/mission-icon.png" 
+            // src="/src/assets/mission-icon.png" 
+            src={missionImage}
             alt="Mission" 
             className="vmv-icon mb-3"
             width="80"
@@ -104,7 +108,8 @@ export default function About() {
       <Col lg={4} md={6}>
         <div className="vmv-card shadow-lg p-4 text-center">
           <img 
-            src="/src/assets/values-icon.png" 
+            // src="/src/assets/values-icon.png" 
+            src={valueImage}
             alt="Values" 
             className="vmv-icon mb-3"
             width="80"
