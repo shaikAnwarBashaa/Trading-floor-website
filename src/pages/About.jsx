@@ -2,10 +2,10 @@
 import React from "react";
 import { Container, Row, Col } from "react-bootstrap";
 import { Link } from "react-router-dom";
-import aboutImge from '/assets/about-illustration.png'
-import visionImage from "/assets/vision-icon.png"
-import missionImage  from '/assets/mission-icon.png'
-import valueImage from '/assets/values-icon.png'
+import aboutImge from '../assets/about-illustration.png'
+import visionImage from '../assets/vision-icon.png'
+import missionImage  from '../assets/mission-icon.png'
+import valueImage from '../assets/values-icon.png'
 export default function About() {
   return (
     <main>
