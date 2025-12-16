@@ -2,8 +2,8 @@
 import React from "react";
 import { Container, Row, Col, Card } from "react-bootstrap";
 
-import featurepriceactionImage from '/src/assets/feature-price-action.png'
-import riskmangementImage from '/src/assets/feature-risk-management.png'
+import featurepriceactionImage from '../assets/feature-price-action.png'
+import riskmangementImage from '../assets/feature-risk-management.png'
 
 const features = [
   {
@@ -24,7 +24,7 @@ const features = [
     title: "Trading psychology",
     desc:
       "Master discipline, patience, and emotional control to trade with clarity and confidence.",
-    img: "/src/assets/feature-psychology.png",
+    img: "../assets/feature-psychology.png",
   },
   {
     title: "Beginner to Pro Learning Path",
