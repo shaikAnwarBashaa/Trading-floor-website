@@ -4,45 +4,49 @@ import { Container, Row, Col, Card } from "react-bootstrap";
 
 import featurepriceactionImage from '../assets/feature-price-action.png'
 import riskmangementImage from '../assets/feature-risk-management.png'
-
+import featurePsychology  from '../assets/feature-psychology.png'
+import featureBeginnerPath from '../assets/feature-beginner-path.png'
+import featureCommunity  from  "../assets/feature-community.png"
+import featureWorkshop  from   "../assets/feature-workshop.png"
 const features = [
   {
     title: "Price Action Trading",
     desc:
       "Learn to read candlestick patterns, support & resistance, and chart movements without relying on complicated indicators.",
     // img: "/src/assets/feature-price-action.png",
-     img :{featurepriceactionImage}
+     img :featurepriceactionImage
   },
   {
     title: "Risk Management",
     desc:
       "Protect your capital, manage position sizing, and build strategies that ensure long-term growth.",
     // img: "/src/assets/feature-risk-management.png",
-    img:{riskmangementImage}
+    img:riskmangementImage
   },
   {
     title: "Trading psychology",
     desc:
       "Master discipline, patience, and emotional control to trade with clarity and confidence.",
-    img: "../assets/feature-psychology.png",
+    img: featurePsychology
   },
   {
     title: "Beginner to Pro Learning Path",
     desc:
       "Step-by-step training tailored for both new and experienced traders.",
-    img: "/src/assets/feature-beginner-path.png",
+    img: featureBeginnerPath
+    
   },
   {
     title: "Community Learning",
     desc:
       "Engage with a like-minded trader community to share ideas, strategies, and market insights.",
-    img: "/src/assets/feature-community.png",
+    img: featureCommunity,
   },
   {
     title: "Workshop & mentorship",
     desc:
       "Interactive sessions and one-on-one guidance to sharpen your trading edge.",
-    img: "/src/assets/feature-workshop.png",
+    img: featureWorkshop,
   },
 ];
 
